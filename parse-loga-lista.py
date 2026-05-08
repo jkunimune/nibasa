@@ -6,7 +6,7 @@ import re
 from typing import Optional
 
 
-LANGUAGES = ["Engle", "Frans", "Espanya", "Arab", "Hindu", "putung Han", "Nipon"]
+LANGUAGES = ["Engle", "Frans", "Espanya", "Arab", "Hindi", "putung Han", "Nipon"]
 
 WARNINGS: list[Warning] = []
 
@@ -157,10 +157,6 @@ def infer_pronunciation(word: str, language: str) -> str:
         "ai", "ao", "ei", "eu", "oi", "ou",
         "ái", "áo", "éi", "éu", "ói", "óu",
     ]
-    voiceless_obstruents = [
-        "p", "t", "k", "f", "th", "s", "hl", "sh", "h",
-        "kc", "q", "x", "pc",
-    ]
     sonorants = [
         "m", "n", "ng", "hm", "hn", "hng",
         "l", "r", "hl", "hr",
@@ -175,21 +171,21 @@ def infer_pronunciation(word: str, language: str) -> str:
         for i in range(len(letters) - len(digraph), -1, -1):
             if letters[i:i + len(digraph)] == [letter for letter in digraph]:
                 letters = letters[:i] + [digraph] + letters[i + len(digraph):]
-    # remove any apostrophes that were probably only there to split digraphs, and hyphens
-    for i in range(len(letters) - 3, -1, -1):
-        if letters[i + 1] == "'" and letters[i][-1] in "zskgtdlmnkgpb" and letters[i + 2][0] in "ghscqx":
+    # remove any apostrophes that were only there to split digraphs
+    for i in range(len(letters) - 1, -1, -1):
+        if letters[i] == "'":
             letters = letters[:i + 1] + letters[i + 2:]
     # also remove all hyphens
     for i in range(len(letters) - 1, -1, -1):
         if letters[i] == "-":
             letters = letters[:i] + letters[i + 1:]
-    # change some apostraphes to ejectives
+    # change modifier apostraphes to ejectives
     for i in range(len(letters) - 2, -1, -1):
-        if letters[i][-1] in voiceless_obstruents and letters[i + 1] == "'":
+        if letters[i + 1] == "ʼ":
             letters = letters[:i] + [letters[i] + "ʼ"] + letters[i + 2:]
-    # finally, change remaining apostrophes to glottal stops
+    # finally, change turned commas to glottal stops
     for i in range(len(letters)):
-        if letters[i] == "'":
+        if letters[i] == "ʻ":
             letters[i] = "ʔ"
 
     # find the syllable breaks

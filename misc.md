@@ -402,6 +402,14 @@ in English, we have "make" as a causative and "get" as a passivizer.
 in Japanese, "give" can mark a beneficiary, "get" can be a passivizer.
 in Hindi, "go" sometimes marks intransitive and "give" sometimes marks transitive.
 
+# colors
+
+there are six basic colors in PUDUL: `siah`, `bak`, `rubi`, `mancan`, green, and `lazur`.  black and white are the only of these that are abstract terms; the others all draw their names from plants or stones.  these six colors are fairly broad (`rubi` includes brown, `mancan` includes both yellow and orange, and `lazur` includes all kinds of blue and purple) and should be used in compound words instead of other color terms whenever possible.
+
+in addition, there are tons of other more specific color words that also draw their names from stones and plants.  common ones include `kafe` (brown), `zambul` (purple), `noranga` (orange), `asman` (light blue), and `nil` (indigo).  these should be first added to the dictionary with their other meaning and then have a `-kolor` form added for the color meaning which links to the other meaning.
+
+The only abstract color words besides black and white are cyan and magenta, which form a larger eight-color system useful for computing.  Cyan and magenta are defined as the colors formed by those combinations of LED, while the other possible combinations are already covered by the existing five words.
+
 # hyperspecific transcription notes
 
 country names should be stripped to whatever minimum root is present in both the country name, language name, and people name.
@@ -461,16 +469,17 @@ ij -> ei
 ## English
 
 if a word ends in b, d, or g, append "e"
-place names that come from languages outside english should be spelld with the same vowel letters as in english, if that brings it closer to the etymological pronunciation.
 stress: accute accent
 sh -> c
 th -> th no matter voicing
-plural marker -> keep
+plural marker -> keep only keep if it's in _all_ forms of the words
 north/south/east/west -> translated
+and -> va
 new -> nove
 the -> remove
 island -> nesia
 -er -> -er in names (-a normally)
+er, ur, ir -> er in names
 au -> o
 long o -> o or ou depending on what matches the spelling better
 long a -> ei
@@ -525,7 +534,7 @@ add -a to the end if it ends with voiced obstruent and has a feminine form
 
 ## Portuguese
 
-plural marker -> keep
+plural marker -> keep only keep if it's in _all_ forms of the words
 lh -> ly
 nh -> ny
 north/south/east/west -> translated
@@ -540,7 +549,7 @@ la/el/las/los -> remove
 ## Spanish
 
 stress: accute accent
-plural marker -> keep
+plural marker -> keep only keep if it's in _all_ forms of the words
 ll -> ly
 ñ -> ny
 norte/sud/este/oeste -> translated

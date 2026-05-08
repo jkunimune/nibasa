@@ -37,9 +37,9 @@ there exist several additional letters that are only used in proper names, techn
 - `q` and `gq` for the voiceless and voiced postalveolar clicks (k͡! and ɡ͡!)
 - `x` and `gx` for the voiceless and voiced lateral clicks (k͡ǁ and ɡ͡ǁ)
 - `pc` and `bc` for the voiceless and voiced labial clicks (k͡ʘ and g͡ʘ)
-- `'` for the glottal stop (ʔ) and for ejective stops (kʼ)
+- `ʻ` and `ʼ` for the glottal stop (ʔ) and for ejective stops (kʼ) (a straight apostraphe may be used for both)
 - `eu` for the diphthong eu̯
-- `á`, `é`, `í`, `ó`, and `ú` for irregular stress (the accents are often omitted after the first time a word is used, or not used at all in informal writing)
+- `á`, `é`, `í`, `ó`, and `ú` for irregular stress (the accents may be omitted after the first time a word is used, or not used at all in informal writing)
 
 Because of the wide variety of backgrounds learners of PUDUL have, it is common for some letters' pronunciations to vary somewhat from person to person.
 For example, many pronounce `h` as [x], `v` as [v], or `r` as [ɹ].
@@ -87,6 +87,16 @@ including when used as adjectives.
 Other nouns – including months, days of the week, and honorifics – are typically lowercase.
 The words `dunia`, `muezi`, and `nit` may be capitalized if they are used as proper nouns (i.e. The Moon rather than any old moon).
 The first letter of a sentence is also typically capitalized.
+
+### punctuation
+
+Niloga uses all of the standard punctuation of the Latin alphabet, including periods, commas, dashes, and parentheses.
+Questions and exclamations are marked with a single question mark or exclamation mark at the end.
+Quotes are delimited by upper concave double quotation marks `“` and `”`, and nested quotes are delimited by single quotation marks `‘` and `’` (straight quotation marks may also be used).
+
+In numbers, a period is used as the decimal separator, and thin spaces are used as thousands separators: `938 272 089.43`.
+
+Hyphens are not typically used in Niloga, but may be used to group words in phrases where the structure is unclear.
 
 ## vocabulary
 
@@ -148,7 +158,7 @@ Latin was the language of the Roman Empire, and its descendants are some of the 
 | -a      | -a\* | |
 | -ia     | -i\*\*\* | famili |
 | -ex     | -e   | jude |
-| -is     | -i   | tesi
+| -is     | -i/e\*\*\*\* | tesi, ave
 | -ēs     | -    | magnet |
 | -o-     | -o   | bio |
 | -t      | -ze? | Marze |
@@ -162,6 +172,7 @@ Latin was the language of the Roman Empire, and its descendants are some of the 
 \* Nouns describing people and adjectives all take “-e” instead of “-a” or “-o”.
 \*\* The full suffix "-ium" is retained for the names of chemical elements.
 \*\*\* Feminine or Greek “-i” is expanded to “-ia” for words representing places that would otherwise be two syllables.
+\*\*\*\* The vowel should be taken from English, Spanish, or Portuguese, in that order.
 
 words should be adapted as whatever part of speech is most semantically appropriate.
 when multiple parts of speech would be reasonable, nouns should be preferred, followed by verbs, then adjectives.
@@ -170,7 +181,7 @@ prefixing forms should only be used if all other forms are now rare.
 Generally, “c” is soft when followed by “i”, “e”, or “y” and hard otherwise.
 However, note that Nibasa treats “c” as hard if it is hard in Russian (as descendants of Greek "κ” usually are).
 
-Generic suffixes are omitted entirely if they have been lost in English, Spanish, and Portuguese and doing so does not violate the phonotactics.  Note that the suffix is not considered lost from English if there's still a silent "-e" (so "lake" is still _lako_, not _lak_).
+Final vowels are omitted if they have been lost in English and doing so does not violate the phonotactics (so "cup" is _kup_ rather than _kupa_).  Note that the suffix is not considered lost from English if there's still a silent "-e" (so "lake" is still _lako_, not _lak_).
 
 Words recently loaned from Latin that retain their full Latinate suffix in modern languages, such as "virus", naturally also retain their full suffix in Nibasa.
 
@@ -360,7 +371,7 @@ More specifically, the general process for adopting a proper, technical, or cult
 For example, consider the Italian word _pizza_.  Italian already uses the Latin alphabet, so there's no need to romanize.  We consider each letter:
 - The letter _p_ represents [p] in Italian but [pʰ] in PUDUL.  While these sounds are not exactly the same, because they are not completely different (only one feature distinguishes them) and they do not contrast in Italian (which has no [pʰ]), the native letter is left unchanged.
 - The letter _i_ represents the same sound in both Italian and PUDUL, so it is left unchanged.
-- The letter _z_ represents [t͡s] in Italian but [d͡z] in PUDUL.  These sounds are not completely different – they're both alveolar affricates.  However, _z_ is closer to the Italian phoneme /z/, which can contrast with [t͡s] (see _Pisa_ for a near-minimal pair).  Therefore, it must be remapped to [t͡s].
+- The letter _z_ represents [t͡s] in Italian but [d͡z] in PUDUL.  These sounds are not completely different – they differ only in voicing.  However, the sound [d͡z] is also present in Italian and contrasts with [t͡s].  Therefore, it must be remapped to _ts_.
 - The letter _a_ represents the same sound in both Italian and PUDUL, so it is left unchanged.
 Because there are two *z*s in _pizza_, the PUDUL word should arguably have two *ts*s (_pitstsa_).  However, this would violate the rule that PUDUL words don't have double consonants, so one is dropped to leave _pitsa_.  The stress in Italian is on the first syllable, which agrees with the default PUDUL stress for this word, so no acute accent is needed.
 
@@ -393,6 +404,8 @@ A compound adjective typically comprises an adjective followed by a noun.
 The adjective is usually one of `te` or `nai`, `bon` or `dus`, `dai` or `mini`, `poli` or `sau`, `tele` or `karip`, or `teza` or `mirdu`.
 You can think of it as a noun phrase that describes a quality.
 The antonym of the compound adjective can then be formed by inverting the first element.
+
+Reduplication is also occasionally used to form frequentative verbs.
 
 Compound postpositions also exist to describe many of the specific ways a noun can relate to a sentence, though these are not true compound words and accordingly use spaces instead of hyphens.
 For example, `tema pe` is used as a postposition to indicate the topic of a discussion,
@@ -533,6 +546,8 @@ Commonly used phrases include:
 - henzai pe = currently
 - futuro pe = in the future
 
+Aspect is indicated with auxiliary verbs like `keizuk` (to keep doing something) or `?` (to have done something).
+
 Mood is marked with particles after the predicate.
 The most common mood particles are:
 - nai (negative)
@@ -544,6 +559,5 @@ There is no subjunctive or hypothetical mood in Pudul.
 Conditional sentences are apparent from the inclusion of a conditional clause that ends with “nun gar pe.
 For example, “tu ga bina nun gar pe, zen ga lai” (“if you build it, they will come”).
 
-Voice is not marked in Pudul.
-A passive voice can be approximated by reversing the usual order of the “ga” phrase and “ro” phrase.
-Reflexive and reciprocal voices should be explicitly described by inserting the phrase “auto ro” or “un alo ro”.
+The passive voice is formed in Pudul with the auxiliary verb `get`.
+Reflexive and reciprocal actions should be explicitly described by inserting the phrase “aoto ro” or “un alo ro”.
