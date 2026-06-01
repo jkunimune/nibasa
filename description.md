@@ -25,6 +25,8 @@ the five vowels combine to form five diphthong:
 - `ou` (ou̯)
 - `oi` (oi̯)
 
+in common roots, the only digraph is `ng`, which only appears at the ends of syllables.  note that ŋ is also spelled `n` before `g` and `k` (so `singa` is pronounced _siŋga_, not _\*singa_ or _\*siŋa_).
+
 there exist several additional letters that are only used in proper names, technical terms, and words that are specific to a particular culture:
 - `sh` for the voiceless postalveolar/retroflex fricative (ʃ\~ʂ)
 - `zh` for the voiced postalveolar/retroflex fricative/affricate (ʒ\~ʐ or d͡ʒ\~ɖ͡ʐ)
@@ -380,8 +382,10 @@ In some cases, it can be ambiguous what the "corresponding" PUDUL letter is that
 ### word derivation
 
 Many Nibasa words are formed by combining two existing roots into a compound word.
-The two base words are connected using a hyphen “-”.
-The first word modifies the meaninng of the second.
+The two base words are combined without modification into a single word.
+If this would cause an awkward sequence of letters like `sz`, `kk`, or `iy`,
+then `di` may be inserted between them.
+In either case, the first word modifies the meaninng of the second.
 
 While there are no dedicated suffixes in Nibasa (every morpheme can stand as a word on its own),
 some words are used as suffixes especially often.
@@ -399,11 +403,11 @@ These include:
 - -`te`, which indicates a state
 - -`fa`, which indicates the becoming of a state
 
-There are also some common prefixes for compound adjectives.
-A compound adjective typically comprises an adjective followed by a noun.
-The adjective is usually one of `te` or `nai`, `bon` or `dus`, `dai` or `mini`, `poli` or `sau`, `tele` or `karip`, or `teza` or `mirdu`.
-You can think of it as a noun phrase that describes a quality.
-The antonym of the compound adjective can then be formed by inverting the first element.
+There are also some common suffixes for compound adjectives.
+A compound adjective typically comprises a noun followed by an adjective.
+The adjective is usually one of `te` or `nai`, `bon` or `dus`, `dai` or `mini`, or `teza` or `mirdu`.
+You can think of it as a relative clause that describes a quality.
+The antonym of the compound adjective can then be formed by inverting the second element.
 
 Reduplication is also occasionally used to form frequentative verbs.
 
