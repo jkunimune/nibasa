@@ -361,7 +361,17 @@ my current dictionary notation system has a problem, which is that when a root d
 
 actually, I had in rong.  I just shouldn't have basic "te" and "kara" and "fa" derivatives in the dictionary, period.  they're phrases that users can bild if they feel they need them, but there's no reason anyone would have to look up the phrase in the dictionary.  and those should all take spaces.  the exeption is weird ones that could otherwise be ambiguus, like "unite" and "unifa" which should take hyphens and be in the dictionary (without links to uni!).
 
-the same is true of the active/passive pairs.  instead of listing both the version with get and the version with don, I should just mark it as ambitransitive.  putting the `get` form in the dictionary is especially misleading since it would be rong to use it as a transitive verb and mark the agent with `ro` instead of `ze`.
+the same is true of the active/passive pairs.  instead of listing both the version with get and the version with don, I should just mark it as ambitransitive.
+
+## no, scratch _that_
+
+no, there's a big difference between "estasi" as an intransitive verb and "estasifa" as an intransitive verb.  I think I should encourage people to respect that difference.  it's not like transitive vs intransitive where I expect people to conflate them; everyone should understand the difference between _being_ something and _becoming_ something.
+
+so here's how it'll be.  I'll remove the suffix and consolidate in cases where the aspect doesn't matter much (like for emotions).  but for situations where the adjective is a clear physical state, or where I need a "-fa" form for the action noun anyway, I'll move both verbs to "-fa", with a hyphen because it looks ugly without one.  the "te" form will typicly be left out of the dictionary because that's the default that you can typicly presume.  and any time you use "te" or "fa" in a way not present in the dictionary, I think that should generally be with a space.  so "te" will usually have a space while "-fa" will usually have a hyphen, but that's fine.
+
+and I _won't_ link the "-fa" form back to the main verb because (a) it's such a short suffix why bother and (b) because there _is_ a difference between them when they are used as predicates, even if they show up as different English parts of speech (adjective vs intransitive verb).
+
+also, for emotions, I do need the "meik" form separate for the adjective, but I def don't need to be explicit about the "get" form.
 
 
 # words that are more specific in every language but their originators

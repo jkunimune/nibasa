@@ -120,7 +120,7 @@ Names of living things that exist across large areas are based on their scientif
 unless the scientific name is obscure or another common name is particularly internationally recognizable.
 However, for the most part, the word selection process is done subjectively for each word.
 
-The name of a place, language, or people should always have a suffix to indicate what kind of noun it is.  In the event that there are multiple related names for related concepts (such as _danskere_, _dansk_, and _Danmark_), all should use the same basic root (`Dan etnia`, `Dan loga`, and `Dan desa`).
+The name of a place, language, or people should always have a suffix to indicate what kind of noun it is.  In the event that there are multiple related names for related concepts (such as _danskere_, _dansk_, and _Danmark_), all should use the same basic root.  Typically that's the smallest common component of the names (_dan_ in this case, resulting in `Dan etnia`, `Dan loga`, and `Dan desa`), though if one of the forms ends with `-ia` then it's preferred for geographic terms (hence `Bulgaria` instead of `Bulgar`).
 
 ### spelling conventions
 
@@ -158,9 +158,9 @@ Latin was the language of the Roman Empire, and its descendants are some of the 
 | -us     | -o\* | |
 | -ius    | -i   | |
 | -a      | -a\* | |
-| -ia     | -i\*\*\* | famili |
+| -ia     | -i | famili |
 | -ex     | -e   | jude |
-| -is     | -i/e\*\*\*\* | tesi, ave
+| -is     | -i/e\*\*\* | tesi, ave
 | -ēs     | -    | magnet |
 | -o-     | -o   | bio |
 | -t      | -ze? | Marze |
@@ -173,8 +173,7 @@ Latin was the language of the Roman Empire, and its descendants are some of the 
 
 \* Nouns describing people and adjectives all take “-e” instead of “-a” or “-o”.
 \*\* The full suffix "-ium" is retained for the names of chemical elements.
-\*\*\* Feminine or Greek “-i” is expanded to “-ia” for words representing places that would otherwise be two syllables.
-\*\*\*\* The vowel should be taken from English, Spanish, or Portuguese, in that order.
+\*\*\* The vowel should match English, Spanish, or Portuguese, in that order.
 
 words should be adapted as whatever part of speech is most semantically appropriate.
 when multiple parts of speech would be reasonable, nouns should be preferred, followed by verbs, then adjectives.
@@ -405,7 +404,7 @@ These include:
 
 There are also some common suffixes for compound adjectives.
 A compound adjective typically comprises a noun followed by an adjective.
-The adjective is usually one of `te` or `nai`, `bon` or `dus`, `dai` or `mini`, or `teza` or `mirdu`.
+The adjective is usually one of `te` or `nai`, `bon` or `dus`, `dai` or `mini`, `fasil` or `muskil`, or `teza` or `mirdu`.
 You can think of it as a relative clause that describes a quality.
 The antonym of the compound adjective can then be formed by inverting the second element.
 
@@ -414,14 +413,6 @@ Reduplication is also occasionally used to form frequentative verbs.
 Compound postpositions also exist to describe many of the specific ways a noun can relate to a sentence, though these are not true compound words and accordingly use spaces instead of hyphens.
 For example, `tema pe` is used as a postposition to indicate the topic of a discussion,
 and `bi ze` is used to indicate the reference point of a comparison.
-
-### pseudomorphemes
-
-There are two suffixes that cannot stand as words on their own, but that do hint at the meaning of a root.
-Therefore, roots will sometimes be modified from their most regular transcriptions to include these.
-- Roots that end in -ia or -ya usually describe places (for example, "topia").
-- Roots that end in -ium usually describe chemical elements (for example, "litium").
-These don't necessarily apply to three-letter words, like "dia", or to proper names, like "Stefanium".
 
 ## grammar
 
