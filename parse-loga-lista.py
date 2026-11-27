@@ -6,14 +6,14 @@ import re
 from typing import Optional
 
 
-LANGUAGES = ["Engle", "Frans", "Espanya", "Arab", "Hindi", "putung Han", "Nipon"]
+LANGUAGES = ["Engli", "Frans", "Espanya", "Arab", "Hindi", "putung Han", "Nipon"]
 
 WARNINGS: list[Warning] = []
 
 PRONUNCIATIONS = {
-    "Engle": {
+    "Engli": {
         "a": "ah", "e": "eh", "i": "ee", "o": "o", "u": "oo",
-        "ai": "eye", "ao": "ow", "ei": "ey", "eu": "ew", "oi": "oy", "ou": "oh",
+        "ai": "ye", "ao": "ow", "ei": "ey", "eu": "ew", "oi": "oy", "ou": "oh",
         "zh": "j", "c": "ch", "ʔ": "ʻ",
         "kc": "k|", "gc": "g|", "q": "kǃ", "gq": "gǃ",
         "x": "kǁ", "gx": "gǁ", "pc": "kʘ", "bc": "gʘ",
@@ -59,6 +59,26 @@ PRONUNCIATIONS = {
     },
 }
 
+digraphs = [
+    "hng", "ng", "zh", "sh",
+    "kh", "gh", "th", "dh",
+    "hl", "hm", "hn", "hr", "ts",
+    "gc", "gq", "gx", "pc", "bc",  # omitting "kc" because most of the time it's actually just k'c
+    "ai", "ao", "ei", "eu", "oi", "ou",
+    "ái", "áo", "éi", "éu", "ói", "óu",
+]
+sonorants = [
+    "m", "n", "ng", "hm", "hn", "hng",
+    "l", "r", "hl", "hr",
+]
+vocoids = [
+    "a", "e", "i", "o", "u",
+    "á", "é", "í", "ó", "ú",
+    "ai", "ao", "ei", "eu", "oi", "ou",
+    "ái", "áo", "éi", "éu", "ói", "óu",
+]
+
+
 
 def parse_loga_liste():
     # read the CSV file
@@ -66,7 +86,7 @@ def parse_loga_liste():
     with open("loga-lista.csv", newline="", encoding="utf-8") as source_file:
         reader = csv.DictReader(source_file, delimiter=',', quotechar='"')
         for row in reader:
-            word = row["Unia"].replace("-", "")
+            word = drop_hyphens(row["Unia"])
             if len(word) > 0 and "?" not in row["Unia"]:
                 if word in entries:
                     WARNINGS.append(Warning(10, f'there are two entries for "{word}"'))
@@ -76,8 +96,8 @@ def parse_loga_liste():
     # add any parents that aren't explicitly listed
     for word in list(entries.keys()):
         for link in entries[word]["linke"].split(","):
-            if is_subword(link, word) and link.replace("-", "") not in entries:
-                entries[link.replace("-", "")] = {
+            if is_subword(link, word) and drop_hyphens(link) not in entries:
+                entries[drop_hyphens(link)] = {
                     "Unia": link, "mara-du": entries[word]["mara-du"],
                     "genus": "", "loga-asal": "", "linke": "",
                     **{language: "" for language in LANGUAGES}
@@ -92,7 +112,7 @@ def parse_loga_liste():
         pronunciation = {language: infer_pronunciation(word, language) for language in LANGUAGES}
         etymology = format_etymology(word, row["loga-asal"])
         parent, children, synonyms = interpret_links(word, row["linke"].split(","))
-        word = word.replace("-", "")
+        word = drop_hyphens(word)
         for language in LANGUAGES:
             definitions = parse_definitions(row[language])
             words[language][word] = Word(
@@ -149,24 +169,6 @@ def infer_pronunciation(word: str, language: str) -> str:
     # start by treating each letter as potentially a multi-letter string
     letters = [letter for letter in word]
     # consolidate digraphs
-    digraphs = [
-        "hng", "ng", "zh", "sh",
-        "kh", "gh", "th", "dh",
-        "hl", "hm", "hn", "hr", "ts",
-        "gc", "gq", "gx", "pc", "bc",  # omitting "kc" because most of the time it's actually just k'c
-        "ai", "ao", "ei", "eu", "oi", "ou",
-        "ái", "áo", "éi", "éu", "ói", "óu",
-    ]
-    sonorants = [
-        "m", "n", "ng", "hm", "hn", "hng",
-        "l", "r", "hl", "hr",
-    ]
-    vocoids = [
-        "a", "e", "i", "o", "u",
-        "á", "é", "í", "ó", "ú",
-        "ai", "ao", "ei", "eu", "oi", "ou",
-        "ái", "áo", "éi", "éu", "ói", "óu",
-    ]
     for digraph in digraphs:
         for i in range(len(letters) - len(digraph), -1, -1):
             if letters[i:i + len(digraph)] == [letter for letter in digraph]:
@@ -174,7 +176,7 @@ def infer_pronunciation(word: str, language: str) -> str:
     # remove any apostrophes that were only there to split digraphs
     for i in range(len(letters) - 1, -1, -1):
         if letters[i] == "'":
-            letters = letters[:i + 1] + letters[i + 2:]
+            letters = letters[:i] + letters[i + 1:]
     # also remove all hyphens
     for i in range(len(letters) - 1, -1, -1):
         if letters[i] == "-":
@@ -228,7 +230,7 @@ def infer_pronunciation(word: str, language: str) -> str:
                     syllables[stress] = syllables[stress][:i] + [stressed_letter + syllables[stress][i][1:]] + syllables[stress][i + 1:]
 
     # for english, don't use diacritics
-    if language == "Engle" and stress is not None:
+    if language == "Engli" and stress is not None:
         for j in range(len(syllables[stress])):
             syllables[stress][j] = syllables[stress][j].replace("á", "a").replace("é", "e").replace("í", "i").replace("ó", "o").replace("ú", "u")
 
@@ -242,14 +244,22 @@ def infer_pronunciation(word: str, language: str) -> str:
                 syllables[i][j] = replacements[syllables[i][j][:-1]] + "ʼ"
 
     # for english, all-caps the stressed syllable and do some bonus replacements
-    if language == "Engle" and stress is not None:
+    if language == "Engli":
         for i in range(len(syllables)):
+            if syllables[i][-1] == "s":
+                syllables[i][-1] = "ss"
             if syllables[i][-1] == "ch":
                 syllables[i][-1] = "tch"
             if syllables[i][-1] == "h":
                 syllables[i][-1] = "gh"
-        for j in range(len(syllables[stress])):
-            syllables[stress][j] = syllables[stress][j].upper()
+            if len(syllables[i]) == 1 and syllables[i][0] == "ye":
+                syllables[i][0] = "eye"
+            if "ye" in syllables[i][:-1]:
+                syllables[i][syllables[i].index("ye")] = "i"
+                syllables[i].append("e")
+        if stress is not None:
+            for j in range(len(syllables[stress])):
+                syllables[stress][j] = syllables[stress][j].upper()
 
     # for mandarin, use a macron instead of an acute for stress
     if language == "putung Han":
@@ -258,7 +268,7 @@ def infer_pronunciation(word: str, language: str) -> str:
                 syllables[i][j] = syllables[i][j].replace("á", "ā").replace("í", "ī").replace("ú", "ū").replace("é", "ē").replace("ó", "ō")
 
     # finally, use hyphens or periods for syllable breaks
-    if language == "Engle":
+    if language == "Engli":
         word = "-".join("".join(syllable) for syllable in syllables)
     else:
         word = ".".join("".join(syllable) for syllable in syllables)
@@ -277,7 +287,7 @@ def format_etymology(word: str, etymology: str) -> str:
     if len(etymology) > 0:
         return etymology
     elif "-" in word or " " in word:
-        return word.replace("-", " + ").replace(" ", " + ")
+        return word.replace(" ", " + ").replace("-", " + ")
     else:
         WARNINGS.append(Warning(4, f'"{word}" has no etymology'))
         return ""
@@ -289,7 +299,7 @@ def interpret_links(word: str, links: list[str]) -> tuple[Optional[str], list[st
     children = []
     synonyms = []
     for link in links:
-        link = link.replace("-", "")
+        link = drop_hyphens(link)
         if link == "":
             continue
         elif is_subword(link, word):  # substrings are interpreted as parents (common shortenings)
@@ -372,6 +382,15 @@ def is_subword(subword: str, superword: str) -> bool:
         if subword_component not in superword:
             return False
     return True
+
+
+def drop_hyphens(word: str) -> str:
+    """ remove hyphens, leaving straight apostrophes in places where doing so would form a digraph """
+    for letter in digraphs + sonorants + vocoids:
+        for i in range(1, len(letter)):
+            word = word.replace(letter[:i] + "-" + letter[i:], letter[:i] + "'" + letter[i:])
+    word = word.replace("-", "")
+    return word
 
 
 class Word:

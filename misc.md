@@ -249,10 +249,12 @@ but suffixes with vague and semantically variable meanings should never be produ
 -kan
 -zen
 -gu
--makin
+-makina
  le
  fa
  ta
+
+(the distinction between -gu and -makina is not always obvius.  a makina is something you use while it rests on the ground or a table while a gu is something you hold in your hand.  if it often goes both ways, like a calculator, default to makina.)
 
 don't mention tenses at all to learners.  it will just confuse them.
 teach past tense at some point, teach progressive aspect another time, and that's enuff.
@@ -264,7 +266,7 @@ I need a better name.  with what words do I have to work?
 - earth (geo)
 - global (dunia)
 - international (nasia-medi (could be inter-nasia))
-- human (insan)
+- human (zen)
 - simple (simple)
 - standard (norma)
 - lexicon (loga-jama)
@@ -351,6 +353,8 @@ I could abandon the precept of no articles and lean more into a hawaiian grammar
 # compound adjectives
 
 I've gone back and forth in the past over whether it should be "bon-vizi" or "vizi-bon".  but I think I've finally settled on the former.  it makes a much more intuitive noun (because remember, every adjective is also a noun), and it allows me to use "te" and "nai" for "-ful" and "-less" (as suffixes they already mean "-ness" and "not").
+
+except in the uncommon cases when the adjective doesn't actually describe the noun, but rather the noun provides an axis or context for the adjective.  like moral-bon, or lata-dai.  or basically anything with -fasil or -muskil.
 
 
 # notating common word derivatives in the dictionary

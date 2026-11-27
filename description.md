@@ -28,6 +28,7 @@ the five vowels combine to form five diphthong:
 in common roots, the only digraph is _ng_, which only appears at the ends of syllables.  note that /ŋ/ is also spelled _n_ before _g_ and _k_ (so _singa_ is pronounced /siŋɡa/, not /sinɡa/ or /siŋa/).
 
 there exist several additional letters that are only used in proper names, technical terms, and words that are specific to a particular culture:
+- _eu_ for the diphthong eu̯
 - _sh_ for the voiceless postalveolar/retroflex fricative (ʃ\~ʂ)
 - _zh_ for the voiced postalveolar/retroflex fricative/affricate (ʒ\~ʐ or d͡ʒ\~ɖ͡ʐ)
 - _th_ and _dh_ for the voiceless and voiced dental fricatives (θ and ð)
@@ -40,7 +41,7 @@ there exist several additional letters that are only used in proper names, techn
 - _x_ and _gx_ for the voiceless and voiced lateral clicks (k͡ǁ and ɡ͡ǁ)
 - _pc_ and _bc_ for the voiceless and voiced labial clicks (k͡ʘ and g͡ʘ)
 - _ʻ_ and _ʼ_ for the glottal stop (ʔ) and for ejective stops (kʼ) (a straight apostraphe may be used for both)
-- _eu_ for the diphthong eu̯
+- _'_ for separating letters that would otherwise form a digraph
 - _á_, _é_, _í_, _ó_, and _ú_ for irregular stress (the accents may be omitted after the first time a word is used, or not used at all in informal writing)
 
 Because of the wide variety of backgrounds learners of Niloga have, it is common for some letters' pronunciations to vary somewhat from person to person.
@@ -120,7 +121,7 @@ Names of living things that exist across large areas are based on their scientif
 unless the scientific name is obscure or another common name is particularly internationally recognizable.
 However, for the most part, the word selection process is done subjectively for each word.
 
-The name of a place, language, or people should always have a suffix to indicate what kind of noun it is.  In the event that there are multiple related names for related concepts (such as _danskere_, _dansk_, and _Danmark_), all should use the same basic root.  Typically that's the smallest common component of the names (_dan_ in this case, resulting in `Dan etnia`, `Dan loga`, and `Dan desa`), though if one of the forms ends with `-ia` then it's preferred for geographic terms (hence `Bulgaria` instead of `Bulgar`).
+The name of a place, language, or people should always have a suffix to indicate what kind of noun it is.  In the event that there are multiple related names for related concepts (such as _danskere_, _dansk_, and _Danmark_), all should use the same basic root.  Typically that's the smallest common component of the names, possibly with a vowel for phonotactics (_dan_ in this case, resulting in `Dan etni`, `Dan loga`, and `Dan des`), though if one of the forms ends with `-ia` then that's preferred for geographic terms (hence `Bulgaria` instead of `Bulgar`).
 
 ### spelling conventions
 
@@ -384,11 +385,11 @@ Many Niloga words are formed by combining two existing roots into a compound wor
 The two base words are combined without modification into a single word.
 If this would cause an awkward sequence of letters like _sz_, _kk_, or _iy_,
 then `di` may be inserted between them.
-In either case, the first word modifies the meaninng of the second.
+In either case, the first word modifies the meaning of the second.
 
 While there are no dedicated suffixes in Niloga (every morpheme can stand as a word on its own),
 some words are used as suffixes especially often.
-These include:
+Common suffixes for forming nouns and verbs include:
 - -`sei`, which indicates the object or medium of an action
 - -`zen`, which indicates a person who performs an action or is associated with an idea
 - -`gu`, which indicates a tool used to perform an action or handle an object
@@ -402,13 +403,23 @@ These include:
 - -`te`, which indicates a state
 - -`fa`, which indicates the becoming of a state
 
-There are also some common suffixes for compound adjectives.
-A compound adjective typically comprises a noun followed by an adjective.
-The adjective is usually one of `te` ("-ful") or `nai` ("-less"), `bon` ("good") or `dus` ("bad"), `dai` ("large") or `mini` ("small"), `fasil` ("easy") or `muskil` ("difficult"), or `teza` ("intense") or `mirdu` ("faint").
-You can think of it as a relative clause that describes a quality.
-The antonym of the compound adjective can then be formed by inverting the second element.
+There are also some common affixes for compound adjectives.
+Common prefixes for forming adjectives from nouns include:
+- -`te`, "some"
+- -`nai`, "none"
+- -`poli`, "many"
+- -`sau`, "few"
+- -`bon`, "good"
+- `dus`, "bad"
+- `dai`, "big"
+- `mini`, "small"
+- `teza`, "intense"
+- `legu`, "faint"
+The antonym of the compound adjective can then be formed by inverting the first element.
 
-Reduplication is also occasionally used to form frequentative verbs.
+Similarly, the suffixes `fasil` ("easy"), `muskil` ("difficult"), `konong` ("possible"), and `konongnai` ("impossible") often follow verbs and create adjectives describing how susceptible something is to that action.
+
+Reduplication is occasionally used to form frequentative verbs.
 
 Compound postpositions also exist to describe many of the specific ways a noun can relate to a sentence, though these are not true compound words and accordingly use spaces instead of hyphens.
 For example, `tema pe` is used as a postposition to indicate the topic of a discussion,
