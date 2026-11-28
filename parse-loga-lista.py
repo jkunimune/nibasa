@@ -246,17 +246,20 @@ def infer_pronunciation(word: str, language: str) -> str:
     # for english, all-caps the stressed syllable and do some bonus replacements
     if language == "Engli":
         for i in range(len(syllables)):
+            if len(syllables[i]) == 1 and syllables[i][0] == "ye":
+                syllables[i][0] = "eye"
+            if "ye" in syllables[i][:-1]:
+                syllables[i][syllables[i].index("ye")] = "i"
+                if syllables[i][-1] == "s":
+                    syllables[i][-2] = "c"
+                if syllables[i][-1] != "h":
+                    syllables[i].append("e")
             if syllables[i][-1] == "s":
                 syllables[i][-1] = "ss"
             if syllables[i][-1] == "ch":
                 syllables[i][-1] = "tch"
             if syllables[i][-1] == "h":
                 syllables[i][-1] = "gh"
-            if len(syllables[i]) == 1 and syllables[i][0] == "ye":
-                syllables[i][0] = "eye"
-            if "ye" in syllables[i][:-1]:
-                syllables[i][syllables[i].index("ye")] = "i"
-                syllables[i].append("e")
         if stress is not None:
             for j in range(len(syllables[stress])):
                 syllables[stress][j] = syllables[stress][j].upper()
